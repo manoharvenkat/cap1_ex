@@ -1,5 +1,5 @@
 import math
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, List
 
 
 def to_float(value: Any):
@@ -24,7 +24,7 @@ def clip01(x: float):
 
 def confidence_from_prob(prob: float):
     # prob 0.5 - 0.0 confidence 
-    # prob 0 or 1 -> 1.0 confidence 
+    # prob 0 or 1 - 1.0 confidence 
     return clip01(abs(prob - 0.5) * 2.0)
 
 
